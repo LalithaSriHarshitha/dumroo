@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "locks": [
+      {
+        "clue": "I am the famous year when researchers at Google first introduced the transformer design. Can you guess the number?",
+        "code": "2017",
+        "quote": "Most modern LLMs use a design called the transformer, which researchers at Google introduced in 2017."
+      },
+      {
+        "clue": "When I state something completely false as though it were the absolute truth, what single word describes my tricky mistake?",
+        "code": "hallucination",
+        "quote": "When an LLM states something false as if it were true, the mistake is called a hallucination."
+      },
+      {
+        "clue": "Count the billion parameters that GPT-3 adjusts while it learns. What is the number?",
+        "code": "175",
+        "quote": "GPT-3, released in 2020, has 175 billion parameters, which are the numbers a model adjusts while it learns."
+      }
+    ]
+  }
+}

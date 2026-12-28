@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentNet</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<svg hidden aria-hidden="true">
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-1.6-5-2-8-2v14c3 0 6 .4 8 2 2-1.6 5-2 8-2V4c-3 0-6 .4-8 2zM12 6v14"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.500l2.600 5.300 5.900.900-4.200 4.100 1 5.800L12 16.900l-5.300 2.700 1-5.800L3.500 9.700l5.900-.900z"/></symbol>
+  <symbol id="i-net" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M11 7.5L6.5 15.500M13 7.500l4.500 8M7.500 18h9"/></symbol>
+</svg>
+<header class="top"><div>
+  <div class="logo"><svg class="icon"><use href="#i-net"/></svg>AgentNet</div>
+  <nav role="tablist" aria-label="Pages">
+    <button role="tab" id="tab-build" aria-controls="build">Build</button><button role="tab" id="tab-attacks" aria-controls="attacks">Attacks</button><button role="tab" id="tab-agents" aria-controls="agents">Agents</button><button role="tab" id="tab-log" aria-controls="log">Log</button>
+  </nav>
+  <button id="power" class="danger">Stop all agents</button>
+</div></header>
+<div id="banner" class="banner" role="alert" hidden></div>
+<main>
+  <div id="build" role="tabpanel" aria-labelledby="tab-build">
+    <h1>Turn lesson notes into an escape room</h1>
+    <p class="lead">Three AI agents find each other, build the room and prove it can be solved, while a critic pushes for better clues. Agents gain trust for good work and lose it for bad work.</p>
+    <div class="build">
+      <form id="order" class="panel">
+        <h2>Your lesson</h2>
+        <label for="sample">Choose a lesson</label><select id="sample"></select>
+        <label for="title">Topic</label><input id="title" required maxlength="100">
+        <label for="notes">Story or notes</label><textarea id="notes" placeholder="Paste a story, a paragraph or your lesson notes here" required maxlength="20000"></textarea>
+        <label for="count">Number of locks</label><input id="count" type="number" min="1" max="6" value="3" required>
+        <button class="primary" id="go">Build the room</button>
+        <p id="brain" class="soft small" style="margin-top:12px"></p>
+      </form>
+      <div class="stage">
+        <section id="result" class="panel result" aria-live="polite" hidden></section>
+        <section class="panel"><div id="team" class="team"></div><ol id="feed" class="feed"></ol></section>
+      </div>
+    </div>
+  </div>
+  <div id="attacks" role="tabpanel" aria-labelledby="tab-attacks" hidden>
+    <h1>Can a bad agent cheat?</h1>
+    <p class="lead">Each button sends in a bad agent called Mallory. It runs in a separate test network, so your rooms are safe. New agents start with 20 trust out of 100.</p>
+    <div id="attack-list" class="attacks"></div>
+  </div>
+  <div id="agents" role="tabpanel" aria-labelledby="tab-agents" hidden>
+    <h1>Who is on the network</h1>
+    <p class="lead">What each agent can do, who owns it, and what it is allowed to see. You can stop any of them, even in the middle of a job.</p>
+    <div id="agent-list" class="grid"></div>
+  </div>
+  <div id="log" role="tabpanel" aria-labelledby="tab-log" hidden>
+    <div class="split"><div><h1>Everything that happened</h1><p class="lead" id="chain"></p></div><button id="reset">Clear and start again</button></div>
+    <section class="panel"><table class="log"><thead><tr><th>Who</th><th>What</th><th>Why</th></tr></thead><tbody id="rows"></tbody></table></section>
+  </div>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "ratings": [
+      {
+        "lock": 1,
+        "stars": 4,
+        "comment": "This is a clear, engaging question that encourages students to recall specific historical facts about the lesson."
+      },
+      {
+        "lock": 2,
+        "stars": 4,
+        "comment": "This is a creative way to frame the concept, making students think about definitions rather than just memorizing sentences."
+      },
+      {
+        "lock": 3,
+        "stars": 2,
+        "comment": "The clue is a bit too direct; instead of just asking to count, try asking students to identify the scale of complexity in GPT-3 to make it more challenging."
+      }
+    ]
+  }
+}

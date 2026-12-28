@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "ratings": [
+      {
+        "lock": 1,
+        "stars": 3,
+        "comment": "This is a straightforward, useful question that tests reading comprehension."
+      },
+      {
+        "lock": 2,
+        "stars": 4,
+        "comment": "A clear and engaging clue that helps students identify a key term from the lesson."
+      },
+      {
+        "lock": 3,
+        "stars": 3,
+        "comment": "This provides a plain but effective check on a specific statistic mentioned in the text."
+      }
+    ]
+  }
+}

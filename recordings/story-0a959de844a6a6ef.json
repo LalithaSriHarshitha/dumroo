@@ -1,0 +1,13 @@
+{
+  "model": "gemini",
+  "answer": {
+    "title": "Unlocking the Digital Brain",
+    "intro": "Welcome to our digital exploration challenge! You and your team are on a quest to uncover the mysteries behind the technology that powers AI chatbots. Solve each lock to complete your mission and learn how these models really work.",
+    "scenes": [
+      "You arrive at the sturdy metal locker near the teacher's desk where the first padlock hangs waiting.",
+      "Next, you find a small, locked wooden box resting quietly on the corner of the classroom bookshelf.",
+      "Finally, you approach the heavy storage cabinet at the back of the room, secured by a complex final dial lock."
+    ],
+    "ending": "Congratulations, you have unlocked the secrets of the digital brain! You are now ready to use these amazing tools with a better understanding of how they function."
+  }
+}

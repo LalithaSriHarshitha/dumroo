@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "guesses": [
+      {
+        "lock": 1,
+        "answer": "Jupiter",
+        "reason": "The notes state that Jupiter is the largest planet in the Solar System."
+      },
+      {
+        "lock": 2,
+        "answer": "2",
+        "reason": "The notes mention that Mars has 2 small moons."
+      },
+      {
+        "lock": 3,
+        "answer": "Saturn",
+        "reason": "The notes describe Saturn as being famous for its bright rings made of ice and rock."
+      }
+    ]
+  }
+}

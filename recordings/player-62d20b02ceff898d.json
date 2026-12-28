@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "guesses": [
+      {
+        "lock": 1,
+        "answer": "24",
+        "reason": "The notes state that the march to Dandi lasted 24 days."
+      },
+      {
+        "lock": 2,
+        "answer": "Gandhi",
+        "reason": "The notes mention the Salt March was led by Mahatma Gandhi."
+      },
+      {
+        "lock": 3,
+        "answer": "pillars",
+        "reason": "The notes explain that Emperor Ashoka spread messages on stone pillars."
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "ratings": [
+      {
+        "lock": 1,
+        "stars": 4,
+        "comment": "This clue uses a fun, descriptive riddle that makes students connect the concept of size to the correct planet."
+      },
+      {
+        "lock": 2,
+        "stars": 5,
+        "comment": "A clever way to test if students can identify the red planet and recall specific facts about its moons."
+      },
+      {
+        "lock": 3,
+        "stars": 4,
+        "comment": "This is a creative and evocative way to describe Saturn's rings while testing knowledge of its characteristics."
+      }
+    ]
+  }
+}

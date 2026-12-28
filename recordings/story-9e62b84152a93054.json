@@ -1,0 +1,13 @@
+{
+  "model": "gemini",
+  "answer": {
+    "title": "Journey Through Time",
+    "intro": "Welcome, history explorers! To complete your quest and unlock the secrets of the past, you must work together to open three hidden locks.",
+    "scenes": [
+      "The first lock is attached to the old wooden storage box on the back desk.",
+      "The second lock is secured around the metal handle of the supply closet door.",
+      "The third lock is fastened to the large map hanging by the front chalkboard."
+    ],
+    "ending": "Congratulations, historians! You successfully opened every lock and unlocked the mysteries of the past."
+  }
+}

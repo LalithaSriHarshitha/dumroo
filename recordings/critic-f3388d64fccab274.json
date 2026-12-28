@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "ratings": [
+      {
+        "lock": 1,
+        "stars": 4,
+        "comment": "This is a fun and playful way to ask for the number of days."
+      },
+      {
+        "lock": 2,
+        "stars": 3,
+        "comment": "This is a plain but useful question about the lesson."
+      },
+      {
+        "lock": 3,
+        "stars": 4,
+        "comment": "This is a clear and engaging clue that tests reading comprehension."
+      }
+    ]
+  }
+}

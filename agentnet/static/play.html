@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escape room</title>
+<style>
+:root { color-scheme:dark; --bg:#14204a; --card:#1e2d63; --ink:#fff; --soft:#bcc8ee; --line:#3a4b8c; --yellow:#ffc933; --good:#6fe3ae; --bad:#ffa6ab; }
+* { box-sizing:border-box; }
+body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font:18px/1.55 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif; }
+main { max-width:680px; margin:auto; padding:48px 20px; }
+h1 { font-size:36px; line-height:1.15; letter-spacing:-.02em; margin:0 0 12px; text-wrap:balance; } h2 { margin:0 0 6px; font-size:22px; } p { margin:0; }
+.locks { display:flex; gap:14px; margin:32px 0 18px; padding:0; list-style:none; }
+.locks li { width:64px; height:64px; border-radius:16px; border:2px solid var(--line); display:grid; place-items:center; color:var(--soft); }
+.locks li.now { border-color:var(--yellow); color:var(--yellow); } .locks li.open { background:var(--good); border-color:var(--good); color:var(--bg); }
+svg { width:32px; height:32px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.shackle { transition:transform .3s; } .open .shackle { transform:translateY(-3px); }
+section { background:var(--card); border-radius:18px; padding:28px; }
+.scene { color:var(--soft); } .clue { font-size:23px; line-height:1.4; margin:18px 0 22px; text-wrap:pretty; }
+form { display:flex; flex-wrap:wrap; gap:10px; }
+input,button { font:inherit; border-radius:12px; padding:12px 18px; }
+input { flex:1; min-width:160px; background:var(--bg); color:var(--ink); border:2px solid var(--line); }
+button { background:var(--yellow); color:#14204a; border:0; font-weight:700; cursor:pointer; }
+:focus-visible { outline:3px solid var(--yellow); outline-offset:3px; }
+#said { min-height:28px; margin-top:14px; } .good { color:var(--good); } .bad { color:var(--bad); }
+@media (prefers-reduced-motion:reduce) { .shackle { transition:none; } }
+</style>
+</head>
+<body>
+<main id="room"><p>Loading the room…</p></main>
+<script>
+"use strict";
+const id = location.pathname.split("/").pop(), main = document.getElementById("room");
+function el(tag, attributes = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
+  node.append(...children); return node;
+}
+function padlock() {
+  const holder = document.createElement("template");  // fixed markup only, no text from agents
+  holder.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="shackle" d="M8 11V8a4 4 0 0 1 8 0v3"/><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M12 15v2"/></svg>';
+  return holder.content.firstChild;
+}
+(async () => {
+  const response = await fetch(`/api/play/${id}`).catch(() => null);
+  if (!response?.ok) { main.replaceChildren(el("h1", {}, "This room is not open"), el("p", {}, "Ask your teacher to build it again.")); return; }
+  const { story, clues } = await response.json();
+  document.title = story.title;
+  let current = 0;
+  const locks = clues.map(() => el("li", {}, padlock())), card = el("section"), said = el("p", { id: "said", role: "status" });
+  main.replaceChildren(el("h1", {}, story.title), el("p", {}, story.intro), el("ul", { class: "locks", "aria-label": "Locks" }, ...locks), card, said);
+
+  function draw(focus) {
+    locks.forEach((lock, i) => {
+      lock.className = i < current ? "open" : i === current ? "now" : "";
+      lock.setAttribute("aria-label", `Lock ${i + 1}, ${i < current ? "open" : "locked"}`);
+    });
+    if (current === clues.length) { card.replaceChildren(el("h2", { class: "good" }, "You escaped!"), el("p", {}, story.ending)); said.textContent = ""; return; }
+    const input = el("input", { "aria-label": "Your code", placeholder: "Your code", maxlength: 100, autocomplete: "off", required: "" });
+    const form = el("form", {}, input, el("button", {}, "Open the lock"));
+    form.onsubmit = async event => {
+      event.preventDefault();
+      const reply = await fetch(`/api/rooms/${id}/try`, { method: "POST", headers: { "X-Agentnet-Operator": "1", "Content-Type": "application/json" }, body: JSON.stringify({ lock: current + 1, answer: input.value }) }).catch(() => null);
+      if (!reply?.ok) { said.textContent = "The lock is not responding. Ask your teacher."; said.className = "bad"; return; }
+      if ((await reply.json()).opened) { current += 1; said.textContent = `Click! Lock ${current} is open.`; said.className = "good"; draw(true); }
+      else { said.textContent = "Still locked. Read the clue again."; said.className = "bad"; input.select(); }
+    };
+    card.replaceChildren(el("h2", {}, `Lock ${current + 1} of ${clues.length}`), el("p", { class: "scene" }, story.scenes[current]), el("p", { class: "clue" }, clues[current]), form);
+    if (focus) input.focus();
+  }
+  draw(false);
+})();
+</script>
+</body>
+</html>

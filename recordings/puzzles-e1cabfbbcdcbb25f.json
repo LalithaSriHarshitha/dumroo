@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "locks": [
+      {
+        "clue": "Count the steps of days the brave march to Dandi took, and give me just the number as your magic word!",
+        "code": "24",
+        "quote": "The march to Dandi lasted 24 days."
+      },
+      {
+        "clue": "Which famous leader guided the Salt March? Tell me his last name!",
+        "code": "Gandhi",
+        "quote": "The Salt March led by Mahatma Gandhi began in 1930."
+      },
+      {
+        "clue": "What kind of monuments did Emperor Ashoka use to spread his peaceful messages?",
+        "code": "pillars",
+        "quote": "Emperor Ashoka ruled the Maurya Empire and spread messages of peace on stone pillars."
+      }
+    ]
+  }
+}

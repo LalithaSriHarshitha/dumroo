@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "locks": [
+      {
+        "clue": "I am the giant king of the planets, holding the crown for the biggest size of all! What word am I?",
+        "code": "Jupiter",
+        "quote": "Jupiter is the largest planet in the Solar System."
+      },
+      {
+        "clue": "Count the red planet's tiny nighttime companions guarding the dark sky. What number am I?",
+        "code": "2",
+        "quote": "Mars has 2 small moons called Phobos and Deimos."
+      },
+      {
+        "clue": "I am the chilly, shining crown of ice and rock orbiting far out in space. What word am I?",
+        "code": "Saturn",
+        "quote": "Saturn is famous for its bright rings made of ice and rock."
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "gemini",
+  "answer": {
+    "title": "Journey Through Space",
+    "intro": "Welcome, space explorers! Your mission is to unlock the three secret panels of the command module to launch your rocket.",
+    "scenes": [
+      "The first lock is attached to the glowing main control console.",
+      "The second lock is secured to the storage compartment beneath the pilot seat.",
+      "The third lock is fastened to the heavy metal airlock door at the back of the room."
+    ],
+    "ending": "All locks are open and the engines roar to life as you blast off into the stars!"
+  }
+}

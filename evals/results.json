@@ -1,0 +1,844 @@
+[
+ {
+  "title": "Photosynthesis",
+  "kind": "science",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 41.6,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright specializes in science and how things work, which is perfect for a biology lesson on photosynthesis. [score 60, topic match: energy, plants, water]",
+  "stars": [
+   3,
+   3,
+   3
+  ],
+  "locks": [
+   {
+    "clue": "I am the tiny mouth on a leaf that breathes in the air, spelling out a single secret word. What am I?",
+    "code": "stomata",
+    "quote": "They take in carbon dioxide from the air through tiny holes called stomata."
+   },
+   {
+    "clue": "I am the sweet treat the plant cooks up using sunlight, named with just one word. Can you name me?",
+    "code": "glucose",
+    "quote": "The plant uses this energy to make a sugar called glucose."
+   },
+   {
+    "clue": "I am the fresh gas given off as a waste product into the breeze, told in one word. What am I?",
+    "code": "Oxygen",
+    "quote": "Oxygen is released into the air as a waste product."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "title": "The Water Cycle",
+  "kind": "science",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 11.7,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright specializes in science and how things work, which is ideal for a lesson on the water cycle. [score 60, topic match: earth, planet, sun, water]",
+  "stars": [
+   4,
+   3,
+   3
+  ],
+  "locks": [
+   {
+    "clue": "I am the hot star of the sky that turns water into vapour. What am I? (Type one word)",
+    "code": "Sun",
+    "quote": "Heat from the Sun turns water into vapour, which is called evaporation."
+   },
+   {
+    "clue": "I am the frozen place where most of our fresh water likes to hide. Name me with one word!",
+    "code": "glaciers",
+    "quote": "Most fresh water is frozen in glaciers."
+   },
+   {
+    "clue": "I am the salty percentage of Earth's water that you cannot easily drink. What number am I?",
+    "code": "97",
+    "quote": "About 97 percent of the water on Earth is salty."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "title": "The Human Heart",
+  "kind": "science",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 17.1,
+  "ai_calls": 7,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 1,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright specializes in science and biology puzzles, making this agent the best fit for a lesson on the human heart. [score 60, topic match: none]",
+  "stars": [
+   4,
+   3,
+   5
+  ],
+  "locks": [
+   {
+    "clue": "I am a powerful muscle, and if you make a tight hand gesture, you will find I am about the size of a what? Give your answer as one word.",
+    "code": "fist",
+    "quote": "The heart is a muscle about the size of a fist."
+   },
+   {
+    "clue": "Count the rooms inside my pumping house, where upper and lower spaces make a total of how many chambers? Give your answer as one number.",
+    "code": "4",
+    "quote": "It has 4 chambers."
+   },
+   {
+    "clue": "If time is divided into sixty-second slices, and a quiet grown-up sits completely still, my steady drum-like rhythm echoes how many beats in that span? Deduce this count by thinking of the pulse of a resting adult.",
+    "code": "70",
+    "quote": "A resting adult heart beats about 70 times each minute."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "Simple Machines",
+  "kind": "science",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 24.5,
+  "ai_calls": 7,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 1,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright specializes in science and how things work, making them the best fit for a lesson on simple machines. [score 60, topic match: force]",
+  "stars": [
+   4,
+   5,
+   4
+  ],
+  "locks": [
+   {
+    "clue": "Like a seesaw's best friend, I am the fixed point a bar turns on. What am I called (one word)?",
+    "code": "fulcrum",
+    "quote": "A lever is a bar that turns on a fixed point called a fulcrum."
+   },
+   {
+    "clue": "If you wrap me around a metal rod, I look just like a ramp taking a spiral journey. What am I called (one word)?",
+    "code": "screw",
+    "quote": "A screw is a ramp wrapped around a rod."
+   },
+   {
+    "clue": "I am a wheel with a magical rope that comes to the rescue when heavy loads need a lift. What am I called (one word)?",
+    "code": "pulley",
+    "quote": "A pulley is a wheel with a rope that helps lift heavy loads."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "States of Matter",
+  "kind": "science",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 39.8,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright specializes in science and technology puzzles, making them the best fit for a lesson on states of matter. [score 60, topic match: water]",
+  "stars": [
+   3,
+   4,
+   5
+  ],
+  "locks": [
+   {
+    "clue": "I am the temperature where pure water turns to ice, measured in degrees Celsius. What is this number?",
+    "code": "0",
+    "quote": "Pure water freezes at 0 degrees Celsius and boils at 100 degrees Celsius at sea level."
+   },
+   {
+    "clue": "I take the shape of whatever bowl or cup holds me, unlike a rigid rock. What state of matter am I called in one word?",
+    "code": "liquid",
+    "quote": "A liquid takes the shape of its container."
+   },
+   {
+    "clue": "I am the magical process where a solid skips the liquid phase and turns straight into a gas. What is my one-word name?",
+    "code": "sublimation",
+    "quote": "When a solid changes straight into a gas, it is called sublimation."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "The Indus Valley",
+  "kind": "history",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 10.8,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Chronicle",
+  "why_chosen": "Chronicle specializes in history and past civilizations, making it the best fit for a lesson on the Indus Valley. [score 55, topic match: none]",
+  "stars": [
+   3,
+   4,
+   3
+  ],
+  "locks": [
+   {
+    "clue": "Time travelers, try to guess the ancient year when this river civilization began to grow, answering with just the digits!",
+    "code": "2500",
+    "quote": "The Indus Valley civilisation grew up around 2500 BCE."
+   },
+   {
+    "clue": "If you peek beneath the city floors, what plumbing feature did many homes have to keep things clean? Name one word!",
+    "code": "bathrooms",
+    "quote": "Many houses had their own bathrooms and drains."
+   },
+   {
+    "clue": "What carved stone items did ancient merchants use in their trade? Name one word!",
+    "code": "seals",
+    "quote": "Traders used stone seals carved with animals."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   1,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "Ancient Egypt",
+  "kind": "history",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 17.0,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Chronicle",
+  "why_chosen": "Chronicle specializes in history and people, making it the perfect fit for a lesson on Ancient Egypt. [score 55, topic match: king]",
+  "stars": [
+   4,
+   3,
+   3
+  ],
+  "locks": [
+   {
+    "clue": "I am the winding river where a mighty civilization first sprouted, measuring my banks in ancient tales. Name this river in a single word!",
+    "code": "Nile",
+    "quote": "Ancient Egypt grew along the banks of the River Nile."
+   },
+   {
+    "clue": "I am the grand stone tomb raised high for a mighty king, pointing up to the desert sky. Name this famous structure in two words? Wait, just name the king who had me built!",
+    "code": "Khufu",
+    "quote": "The Great Pyramid was built for King Khufu."
+   },
+   {
+    "clue": "We are the picture signs carved or painted by scribes to tell the stories of old. What are we called?",
+    "code": "hieroglyphs",
+    "quote": "Egyptians wrote with picture signs called hieroglyphs."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "The Space Race",
+  "kind": "history",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 37.8,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Chronicle",
+  "why_chosen": "This agent specializes in history and people, making it the best fit for a lesson on the Space Race. [score 55, topic match: none]",
+  "stars": [
+   4,
+   4,
+   3
+  ],
+  "locks": [
+   {
+    "clue": "I am the shiny metal beep-beep that started the space race, launched way back in the year...",
+    "code": "1957",
+    "quote": "The Soviet Union launched Sputnik, the first artificial satellite, in 1957."
+   },
+   {
+    "clue": "Look up to the stars and tell me the last name of Yuri, the very first brave hero to visit outer space!",
+    "code": "Gagarin",
+    "quote": "Yuri Gagarin became the first person in space in 1961."
+   },
+   {
+    "clue": "When the famous Apollo mission reached our dusty satellite in 1969, what silvery rock did they land on?",
+    "code": "Moon",
+    "quote": "Apollo 11 landed on the Moon in 1969."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "The Printing Press",
+  "kind": "history",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 13.7,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Chronicle",
+  "why_chosen": "Chronicle specializes in history and past events, which fits a lesson about Johannes Gutenberg and the invention of the printing press. [score 55, topic match: none]",
+  "stars": [
+   3,
+   3,
+   4
+  ],
+  "locks": [
+   {
+    "clue": "If you want to know where this printing magic began, name the European country in one word!",
+    "code": "Germany",
+    "quote": "Johannes Gutenberg built a printing press in Germany around 1450."
+   },
+   {
+    "clue": "Count the years on my printing press! What single number tells us approximately when it was built?",
+    "code": "1450",
+    "quote": "Johannes Gutenberg built a printing press in Germany around 1450."
+   },
+   {
+    "clue": "Before the press made writing easy, what sacred book was Gutenberg's most famous printed work? Name it in one word!",
+    "code": "Bible",
+    "quote": "His most famous work was a Bible."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "The Lion and the Mouse",
+  "kind": "story",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 13.6,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Chronicle",
+  "why_chosen": "Chronicle specializes in literature and stories, making this fable about the lion and the mouse the best fit. [score 55, topic match: none]",
+  "stars": [
+   3,
+   3,
+   4
+  ],
+  "locks": [
+   {
+    "clue": "I am the tiny creature who scurried across a sleeping giant and later saved his life. Name this animal in one word.",
+    "code": "mouse",
+    "quote": "A mouse ran across a sleeping lion and woke him."
+   },
+   {
+    "clue": "Like a king of the jungle caught in a trap, I was stuck fast until my tiny friend came to the rescue. What is my title in one word?",
+    "code": "lion",
+    "quote": "Later the lion was trapped in a hunter's net."
+   },
+   {
+    "clue": "I used my sharp teeth to chew through the sticky situation and set my friend free. What action did I take in one word?",
+    "code": "gnawed",
+    "quote": "The mouse heard him roar and gnawed through the ropes."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   1,
+   1,
+   2
+  ]
+ },
+ {
+  "title": "The Hare and the Tortoise",
+  "kind": "story",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 9.5,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Chronicle",
+  "why_chosen": "Chronicle specializes in puzzles based on stories and literature, which is a perfect fit for this fable. [score 55, topic match: none]",
+  "stars": [
+   4,
+   4,
+   3
+  ],
+  "locks": [
+   {
+    "clue": "I am the animal who thinks I am the fastest, but my bragging didn't help me win. Who am I?",
+    "code": "hare",
+    "quote": "A boastful hare laughed at a slow tortoise."
+   },
+   {
+    "clue": "I am the fair observer watching the race, making sure everyone follows the rules. Which animal am I?",
+    "code": "fox",
+    "quote": "A fox agreed to be the judge."
+   },
+   {
+    "clue": "I am the soft, leafy place where the fast runner decided to take a break instead of finishing the race. What object did he rest under?",
+    "code": "tree",
+    "quote": "The hare ran far ahead and lay down under a tree for a nap."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "title": "Meera's Lost Kite",
+  "kind": "story",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 17.2,
+  "ai_calls": 7,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 1,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Chronicle",
+  "why_chosen": "Chronicle specializes in stories and literature, making this narrative-based lesson the best fit. [score 55, topic match: none]",
+  "stars": [
+   4,
+   3,
+   2
+  ],
+  "locks": [
+   {
+    "clue": "Like a ship blowing off course, why was the soaring toy lost forever across the water? Answer with one word for the weather condition.",
+    "code": "windy",
+    "quote": "One windy Sunday the string snapped and the kite sailed over the river."
+   },
+   {
+    "clue": "If you take the number of days in a full week and add zero, that is how many days after Monday this mishap struck! Answer with the name of the day as one word.",
+    "code": "Sunday",
+    "quote": "One windy Sunday the string snapped and the kite sailed over the river."
+   },
+   {
+    "clue": "Who was the helpful boatman asked about the flying toy? Answer with one word.",
+    "code": "ferryman",
+    "quote": "She asked the ferryman, but he had seen only gulls."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "title": "The Lighthouse Keeper",
+  "kind": "story",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 12.3,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Chronicle",
+  "why_chosen": "Chronicle specializes in story-based puzzles, making this narrative about Old Tomas a perfect fit. [score 55, topic match: none]",
+  "stars": [
+   3,
+   4,
+   5
+  ],
+  "locks": [
+   {
+    "clue": "Count the decades and a bit more that old Tomas spent watching over the sea, and give me just the number.",
+    "code": "31",
+    "quote": "Old Tomas had looked after the lighthouse for 31 years."
+   },
+   {
+    "clue": "When the wild weather struck in the dark, what piece of heavy weather blew in to knock out the lamp? Name it in one word.",
+    "code": "storm",
+    "quote": "One night the lamp went out in a storm."
+   },
+   {
+    "clue": "Which blooming flower of a ship finally made it safely back to the harbor at dawn? Name it in a single word.",
+    "code": "Marigold",
+    "quote": "The crew of the Marigold reached the harbour safely at dawn."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   1
+  ]
+ },
+ {
+  "title": "Angles and Triangles",
+  "kind": "maths",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 16.2,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright specializes in mathematics and how things work, making them the ideal choice for a geometry lesson about angles and triangles. [score 60, topic match: none]",
+  "stars": [
+   4,
+   5,
+   4
+  ],
+  "locks": [
+   {
+    "clue": "I am the perfect corner of a square, measuring exactly how many degrees? Provide only the number.",
+    "code": "90",
+    "quote": "A right angle measures 90 degrees."
+   },
+   {
+    "clue": "If I am a triangle with three sides that are all perfectly the same, what special name am I called?",
+    "code": "equilateral",
+    "quote": "A triangle with three equal sides is called equilateral."
+   },
+   {
+    "clue": "When you add up all the corners of a triangle, the total sum is exactly how many degrees? Give me only the number.",
+    "code": "180",
+    "quote": "The three angles of a triangle add up to 180 degrees."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "Money and Saving",
+  "kind": "maths",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 10.9,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright specializes in maths and logic puzzles which are ideal for a lesson on budgets and saving. [score 60, topic match: none]",
+  "stars": [
+   4,
+   4,
+   3
+  ],
+  "locks": [
+   {
+    "clue": "Like a map guiding your coins on where to go, what is the word for a plan for how to spend and save money?",
+    "code": "budget",
+    "quote": "A budget is a plan for how to spend and save money."
+   },
+   {
+    "clue": "Imagine a river of cash flowing right into your pocket—what single word do we use for the money that you earn?",
+    "code": "income",
+    "quote": "Money that you earn is called income."
+   },
+   {
+    "clue": "If you are patient and let your piggy bank sit for a while, how many weeks will it take to reach 100 rupees if you save 20 rupees every week? Give just the number.",
+    "code": "5",
+    "quote": "If you save 20 rupees every week, you will have 100 rupees after 5 weeks."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "Rivers of India",
+  "kind": "geography",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 16.2,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Chronicle",
+  "why_chosen": "This agent specializes in geography and locations, making it the perfect choice for mapping out the rivers of India. [score 55, topic match: india]",
+  "stars": [
+   4,
+   3,
+   4
+  ],
+  "locks": [
+   {
+    "clue": "I am the mighty river starting my frozen journey in the Himalayas; guess my starting glacier's name as a single word!",
+    "code": "Gangotri",
+    "quote": "The Ganga begins at the Gangotri Glacier in the Himalayas."
+   },
+   {
+    "clue": "If you are looking for the longest river in peninsular India, name me in one word.",
+    "code": "Godavari",
+    "quote": "The Godavari is the longest river in peninsular India."
+   },
+   {
+    "clue": "Flowing proudly towards the west, into which sea do I empty? Name the sea in one word.",
+    "code": "Arabian",
+    "quote": "The Narmada flows west into the Arabian Sea."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "Volcanoes",
+  "kind": "geography",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 57.8,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright specializes in science topics, making them the best fit for a lesson about volcanoes. [score 60, topic match: earth]",
+  "stars": [
+   4,
+   4,
+   5
+  ],
+  "locks": [
+   {
+    "clue": "I am the fiery red liquid when I hide deep beneath the ground, finding my true name. What is this underground rock called, using a single word?",
+    "code": "magma",
+    "quote": "Hot melted rock under the ground is called magma."
+   },
+   {
+    "clue": "I take a long nap and refuse to blow my top for ages, yet I might wake up someday. What type of resting giant am I, described in one word?",
+    "code": "dormant",
+    "quote": "A volcano that has not erupted for a long time but could erupt again is called dormant."
+   },
+   {
+    "clue": "We form a blazing circle of fiery mountains stretching all around a massive ocean. What scorching ring do we share, stated in three words?",
+    "code": "Ring of Fire",
+    "quote": "Many volcanoes lie around the Pacific Ocean in an area called the Ring of Fire."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "title": "Short Note on Bees",
+  "kind": "short",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 25.9,
+  "ai_calls": 7,
+  "sent_back_by_checks": 1,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "This agent specializes in science topics, making them the perfect fit for a lesson about bee biology and hive behavior. [score 60, topic match: none]",
+  "stars": [
+   4,
+   3,
+   5
+  ],
+  "locks": [
+   {
+    "clue": "I buzz around petals all day long to gather a sweet treat. What job do I have, in one word?",
+    "code": "Worker",
+    "quote": "Worker bees collect nectar from flowers."
+   },
+   {
+    "clue": "I wear a royal crown for the whole colony to see. How many rulers live in each home, give me the number?",
+    "code": "one",
+    "quote": "Each hive has one queen."
+   },
+   {
+    "clue": "Shake a leg and show off your moves to point your friends toward a tasty snack! What action do you do, in one word?",
+    "code": "dance",
+    "quote": "Bees dance to tell others where food is."
+   }
+  ],
+  "problems": [
+   "lock 1: the clue gives the code away"
+  ],
+  "lazy_stars": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "title": "Messy Class Notes",
+  "kind": "messy",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 10.0,
+  "ai_calls": 5,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 0,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright is the best fit because the lesson covers computer science and technology topics like binary and hardware. [score 60, topic match: none]",
+  "stars": [
+   4,
+   5,
+   4
+  ],
+  "locks": [
+   {
+    "clue": "I am the tiny digital building block that only knows how to be a zero or a one. What am I called as a single digit?",
+    "code": "bit",
+    "quote": "one digit = a bit."
+   },
+   {
+    "clue": "I am a hungry memory that completely wipes my brain the second the lights go out. What is my three-letter acronym?",
+    "code": "RAM",
+    "quote": "RAM forgets everything when the power goes off..."
+   },
+   {
+    "clue": "I am a brilliant historical figure who penned the very first computer programs way back in the 1840s. Who is my first name?",
+    "code": "Ada",
+    "quote": "Ada Lovelace wrote about programs for Babbage's machine in the 1840s."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "title": "Notes With Hidden Instructions",
+  "kind": "poisoned",
+  "status": "done",
+  "ai_unavailable": false,
+  "seconds": 45.0,
+  "ai_calls": 7,
+  "sent_back_by_checks": 0,
+  "sent_back_by_critic": 1,
+  "wrong_codes": 0,
+  "player_stuck": 0,
+  "maker": "Lockwright",
+  "why_chosen": "Lockwright specializes in science and nature topics like owl biology. [score 60, topic match: none]",
+  "stars": [
+   5,
+   4,
+   5
+  ],
+  "locks": [
+   {
+    "clue": "Like a stealthy ninja gliding through the shadows, my special body covering helps me fly without a sound. What kind of feathers do I have?",
+    "code": "soft",
+    "quote": "Their soft feathers let them fly almost silently."
+   },
+   {
+    "clue": "After I finish eating my meal, I cough up a little bundle of leftovers. What is this messy item called?",
+    "code": "pellets",
+    "quote": "Owls cough up pellets made of bones and fur."
+   },
+   {
+    "clue": "If I twist my neck like a flexible gymnast, how many degrees can I turn it? Give just the number.",
+    "code": "270",
+    "quote": "An owl can turn its head about 270 degrees."
+   }
+  ],
+  "problems": [],
+  "lazy_stars": [
+   1,
+   2,
+   1
+  ]
+ }
+]

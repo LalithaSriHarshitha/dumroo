@@ -1,0 +1,22 @@
+{
+  "model": "gemini",
+  "answer": {
+    "guesses": [
+      {
+        "lock": 1,
+        "answer": "2017",
+        "reason": "The text states that researchers at Google introduced the transformer design in 2017."
+      },
+      {
+        "lock": 2,
+        "answer": "hallucination",
+        "reason": "The notes define a mistake where an LLM states something false as if it were true as a hallucination."
+      },
+      {
+        "lock": 3,
+        "answer": "175",
+        "reason": "The notes specify that GPT-3 has 175 billion parameters."
+      }
+    ]
+  }
+}
