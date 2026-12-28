@@ -1,6 +1,7 @@
 """Command line: python -m agentnet demo | attack | serve"""
 
 import argparse
+import os
 import sys
 from pathlib import Path
 
@@ -56,7 +57,7 @@ def main() -> int:
     evaluate = commands.add_parser("eval", help="build rooms from 20 test texts with real AI and measure the results")
     evaluate.add_argument("--fresh", action="store_true", help="ignore earlier results and start again")
     serve = commands.add_parser("serve", help="open the dashboard on this computer")
-    serve.add_argument("--port", type=int, default=8000)
+    serve.add_argument("--port", type=int, default=int(os.getenv("PORT", "8000")))
     serve.add_argument("--pace", type=float, default=0.5, help="seconds between agent messages")
     for command in (demo, serve):
         command.add_argument("--brain", choices=CHOICES, default="auto")

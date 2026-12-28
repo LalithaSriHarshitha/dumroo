@@ -3,6 +3,7 @@
 It listens on this computer only and has no login.
 """
 
+import os
 import threading
 from pathlib import Path
 
@@ -128,11 +129,20 @@ def operator_only(x_agentnet_operator: str | None = Header(default=None)) -> Non
         raise HTTPException(403, "Use the dashboard to do this.")
 
 
+def _allowed_hosts() -> list[str]:
+    """Local names, plus the public host Render supplies (or any in AGENTNET_ALLOWED_HOSTS, comma separated)."""
+    hosts = ["127.0.0.1", "localhost", "testserver"]
+    hosts += [h.strip() for h in os.getenv("AGENTNET_ALLOWED_HOSTS", "").split(",") if h.strip()]
+    if external := os.getenv("RENDER_EXTERNAL_HOSTNAME"):
+        hosts.append(external)
+    return hosts
+
+
 def create_app(brain: str = "scripted", record: bool = False, pace: float = 0) -> FastAPI:
     app, control = FastAPI(title="AgentNet"), ControlRoom(brain, record, pace)
     app.state.control = control
     app.mount("/static", StaticFiles(directory=_PAGES), name="static")
-    app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost", "testserver"])
+    app.add_middleware(TrustedHostMiddleware, allowed_hosts=_allowed_hosts())
     guarded = [Depends(operator_only)]
 
     def room_or_404(project: int) -> dict:
@@ -246,5 +256,6 @@ def create_app(brain: str = "scripted", record: bool = False, pace: float = 0) -
 
 def serve(brain: str, record: bool, port: int, pace: float) -> None:
     app = create_app(brain, record, pace)
-    print(f"Dashboard: http://127.0.0.1:{port}   (press Ctrl+C to quit)")
-    uvicorn.run(app, host="127.0.0.1", port=port, log_level="warning")
+    host = os.getenv("AGENTNET_HOST", "127.0.0.1")
+    print(f"Dashboard: http://{host}:{port}   (press Ctrl+C to quit)")
+    uvicorn.run(app, host=host, port=port, log_level="warning")
